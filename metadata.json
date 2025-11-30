@@ -1,0 +1,5 @@
+{
+  "name": " StorySlicer",
+  "description": "Intelligently split long stories into coherent, bite-sized 280-word segments suitable for serial posting.",
+  "requestFramePermissions": []
+}
